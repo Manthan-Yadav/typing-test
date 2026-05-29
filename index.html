@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Typing Test</h1>
+            <p>Test your typing speed and accuracy</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="label">WPM:</span>
+                <span class="value" id="wpm">0</span>
+            </div>
+            <div class="stat">
+                <span class="label">Accuracy:</span>
+                <span class="value" id="accuracy">100%</span>
+            </div>
+            <div class="stat">
+                <span class="label">Time:</span>
+                <span class="value" id="time">60s</span>
+            </div>
+        </div>
+
+        <div class="test-area">
+            <div class="text-display" id="textDisplay">
+                The quick brown fox jumps over the lazy dog. This is a sample text for the typing test. You can type to begin the test. Try to match the text as accurately as possible.
+            </div>
+
+            <textarea 
+                id="userInput" 
+                class="user-input" 
+                placeholder="Click here and start typing..."
+                spellcheck="false">
+            </textarea>
+        </div>
+
+        <div class="button-group">
+            <button id="startBtn" class="btn btn-primary">Start Test</button>
+            <button id="resetBtn" class="btn btn-secondary">Reset</button>
+        </div>
+
+        <div class="results" id="results" style="display: none;">
+            <h2>Test Complete!</h2>
+            <p>Words Per Minute (WPM): <strong id="finalWpm">0</strong></p>
+            <p>Accuracy: <strong id="finalAccuracy">0%</strong></p>
+            <p>Total Time: <strong id="finalTime">0s</strong></p>
+            <p>Correct Characters: <strong id="correctChars">0</strong></p>
+            <p>Total Characters: <strong id="totalChars">0</strong></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
